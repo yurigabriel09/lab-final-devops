@@ -28,7 +28,6 @@ jobs:
 
       - name: Rodar testes dentro do Docker
         run: |
-          docker build -t lab-final:latest .
           docker run --rm lab-final:latest pytest -q
 
 
